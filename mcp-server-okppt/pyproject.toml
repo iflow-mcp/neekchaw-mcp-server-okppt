@@ -1,5 +1,5 @@
 [project]
-name = "mcp-server-okppt"
+name = "iflow-mcp_neekchaw_mcp-server-okppt"
 version = "0.2.0"
 description = "A Python package to insert SVG images into PowerPoint presentations, with MCP server capabilities."
 authors = [
@@ -17,7 +17,7 @@ dependencies = [
 ]
 
 [project.scripts]
-mcp-server-okppt = "mcp_server_okppt.cli:main"
+iflow-mcp-neekchaw-mcp-server-okppt = "mcp_server_okppt.cli:main"
 
 [project.urls]
 "Homepage" = "https://github.com/NeekChaw/mcp-server-okppt"
